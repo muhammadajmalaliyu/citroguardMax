@@ -1,30 +1,40 @@
-# 🍊 CITROGUARD MAX Landing Page
 
-A modern, responsive landing page for **CITROGUARD MAX**, a natural pest repellent spray made with citrus extracts and herbs.
+# 🍊 CITROGUARD MAX – Product Landing Page
 
-## Features
+**A modern digital product experience for a natural citrus-based pest repellent.**
 
-- Responsive design for desktop and mobile
-- Premium modern UI
-- Animated hero section
-- Product showcase
-- Ingredients section
-- Pricing section
-- Customer testimonials
-- Contact & WhatsApp call-to-action
-- Pure HTML & CSS (No JavaScript required)
+## About the Project
 
-## Technologies Used
+CITROGUARD MAX is a responsive product landing page developed to showcase a natural pest repellent spray made with citrus extracts and herbs.
+
+The website presents the product, highlights its ingredients, communicates pricing information and provides customers with convenient contact and WhatsApp enquiry options.
+
+The project demonstrates frontend development skills, responsive web design and the use of modern UI techniques to create an engaging product-focused website.
+
+## Key Features
+
+- Modern, premium user interface.
+- Responsive desktop and mobile layouts.
+- Animated hero section.
+- Product showcase.
+- Ingredients presentation.
+- Product pricing section.
+- Customer testimonials.
+- Contact information.
+- WhatsApp call-to-action.
+- Smooth and visually engaging page design.
+
+## Technology Stack
 
 - HTML5
 - CSS3
-- Google Fonts
+- Google Fonts:
   - Playfair Display
   - Inter
 
 ## Project Structure
 
-```
+```text
 /
 ├── index.html
 └── README.md
@@ -32,57 +42,64 @@ A modern, responsive landing page for **CITROGUARD MAX**, a natural pest repelle
 
 ## Getting Started
 
-1. Clone the repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/citroguard-max.git
+git clone https://github.com/muhammadajmalaliyu/citroguardMax.git
 ```
 
-2. Open the project folder.
+### Run Locally
 
-3. Open `index.html` in your browser.
+1. Open the project folder.
+2. Locate `index.html`.
+3. Open it in your preferred web browser.
 
-No installation or build process is required.
-
-## Customization
-
-You can easily update:
-
-- Product name
-- Product price
-- WhatsApp number
-- Contact details
-- Testimonials
-- Ingredients
-- Colors (CSS variables at the top)
-- Images or icons
+No installation, build tools or additional dependencies are required.
 
 ## Responsive Design
 
-The page is optimized for:
+The landing page is optimised for:
 
-- Desktop
-- Tablet
+- Desktop computers
+- Laptops
+- Tablets
 - Mobile devices
 
-## Future Improvements
+## Customization
 
-- Add JavaScript animations
-- WhatsApp order integration
-- Online payment integration
-- Product image gallery
-- Dark/Light mode
-- FAQ section
-- Customer order form
-- Admin dashboard
-- Inventory management
+The project can be customised by updating:
 
-## License
+- Product name and pricing.
+- Ingredients and product information.
+- WhatsApp number and contact details.
+- Customer testimonials.
+- Colours and CSS variables.
+- Product images and icons.
 
-This project is available for educational and commercial use.
+## Planned Improvements
 
-## Author
+Potential future enhancements include:
 
-Designed and developed by **AudioArtsAfrica**
+- JavaScript-powered animations.
+- Online payment integration.
+- Product image gallery.
+- Frequently Asked Questions section.
+- Customer order form.
+- Admin dashboard.
+- Inventory management.
+- Dark and light mode.
 
-Made with ❤️ in Nigeria.
+## Live Website
+
+Visit: https://citroguard-max.vercel.app/
+
+## Developer
+
+**Muhammad Ajmal Aliyu**
+
+Web Application Developer | Digital Solutions Builder
+
+- GitHub: https://github.com/muhammadajmalaliyu
+- LinkedIn: https://www.linkedin.com/in/muhammadajmalaliyu/
+
+---
